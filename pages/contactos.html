@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contactos | Apio Gomes</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+
+        <div class="container">
+    
+            <a
+                class="navbar-brand fw-bold"
+                href="../index.html"
+            >
+                Apio Gomes
+            </a>
+    
+    
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menu"
+            >
+    
+                <span class="navbar-toggler-icon"></span>
+    
+            </button>
+    
+    
+            <div
+                class="collapse navbar-collapse"
+                id="menuPrincipal"
+            >
+    
+                <ul class="navbar-nav ms-auto">
+    
+                    <li class="nav-item">
+    
+                        <a
+                            class="nav-link"
+                            href="../index.html"
+                        >
+                            Início
+                        </a>
+    
+                    </li>
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            class="nav-link active"
+                            href="sobre.html"
+                        >
+                            Sobre mim
+                        </a>
+    
+                    </li>
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            class="nav-link"
+                            href="projetos.html"
+                        >
+                            Projetos
+                        </a>
+    
+                    </li>
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            class="nav-link"
+                            href="contactos.html"
+                        >
+                            Contactos
+                        </a>
+    
+                    </li>
+    
+                </ul>
+    
+            </div>
+    
+        </div>
+    
+    </nav>
+
+
+    <!-- Cabeçalho -->
+    <section class="contact-hero">
+
+        <div class="container">
+
+            <div class="row justify-content-center text-center">
+
+                <div class="col-lg-8">
+
+                    <span class="section-label">
+                        CONTACTO
+                    </span>
+
+                    <h1>
+                        Vamos criar algo
+                        <span class="highlight">
+                            juntos?
+                        </span>
+                    </h1>
+
+                    <p>
+                        Tens uma ideia para um projeto?
+                        Gostarias de colaborar comigo?
+                        Estou sempre disponível para conhecer
+                        novas ideias e conversar sobre possíveis
+                        oportunidades de colaboração.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Área de contacto -->
+    <section class="section-padding contact-form-section">
+
+        <div class="container">
+
+            <div class="row g-5 align-items-start">
+
+                <!-- Informação -->
+                <div class="col-lg-5">
+
+                    <span class="section-label">
+                        FALA COMIGO
+                    </span>
+
+                    <h2 class="section-title">
+                        Entra em contacto
+                    </h2>
+
+                    <p class="section-text">
+
+                        Se tens um projeto em mente, uma ideia que
+                        gostarias de desenvolver ou simplesmente
+                        queres discutir uma possível colaboração,
+                        utiliza o formulário ao lado para me enviares
+                        uma mensagem.
+
+                    </p>
+
+                    <p class="section-text">
+
+                        Terei todo o gosto em conhecer a tua proposta
+                        e perceber de que forma poderemos trabalhar
+                        juntos no futuro.
+
+                    </p>
+
+
+                    <!-- Contactos adicionais -->
+                    <div class="contact-info">
+
+                        <div class="contact-info-item">
+
+                            <div class="contact-info-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+
+                            <div>
+                                <h5>Email</h5>
+
+                                <p>
+                                    apiokamapal@proton.me
+                                    .pt
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-info-item">
+
+                            <div class="contact-info-icon">
+                                <i class="bi bi-chat-dots"></i>
+                            </div>
+
+                            <div>
+                                <h5>Projetos e colaborações</h5>
+
+                                <p>
+                                    Estou aberto a novas ideias,
+                                    projetos e oportunidades.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Formulário -->
+                <div class="col-lg-7">
+
+                    <div class="contact-form-card">
+
+                        <h3>
+                            Envia-me uma mensagem
+                        </h3>
+
+                        <p>
+                            Preenche o formulário abaixo e entrarei
+                            em contacto contigo assim que possível.
+                        </p>
+
+
+                        <form
+                            id="contactForm"
+                            action="#"
+                            method="POST"
+                        >
+
+                            <!-- Nome -->
+                            <div class="mb-4">
+
+                                <label
+                                    for="nome"
+                                    class="form-label"
+                                >
+                                    Nome
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nome"
+                                    name="nome"
+                                    placeholder="O teu nome"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Email -->
+                            <div class="mb-4">
+
+                                <label
+                                    for="email"
+                                    class="form-label"
+                                >
+                                    Email
+                                </label>
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="email"
+                                    name="email"
+                                    placeholder="o-teu-email@exemplo.com"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <!-- Assunto -->
+                            <div class="mb-4">
+
+                                <label
+                                    for="assunto"
+                                    class="form-label"
+                                >
+                                    Assunto
+                                </label>
+
+                                <select
+                                    class="form-select"
+                                    id="assunto"
+                                    name="assunto"
+                                    required
+                                >
+
+                                    <option
+                                        value=""
+                                        selected
+                                        disabled
+                                    >
+                                        Escolhe uma opção
+                                    </option>
+
+                                    <option value="projeto">
+                                        Discussão sobre um projeto
+                                    </option>
+
+                                    <option value="colaboracao">
+                                        Proposta de colaboração
+                                    </option>
+
+                                    <option value="ideia">
+                                        Partilhar uma ideia
+                                    </option>
+
+                                    <option value="outro">
+                                        Outro assunto
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Mensagem -->
+                            <div class="mb-4">
+
+                                <label
+                                    for="mensagem"
+                                    class="form-label"
+                                >
+                                    Mensagem
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="mensagem"
+                                    name="mensagem"
+                                    rows="6"
+                                    placeholder="Escreve aqui a tua mensagem..."
+                                    required
+                                ></textarea>
+
+                            </div>
+
+
+                            <!-- Consentimento -->
+                            <div class="form-check mb-4">
+
+                                <input
+                                    class="form-check-input"
+                                    type="checkbox"
+                                    id="consentimento"
+                                    required
+                                >
+
+                                <label
+                                    class="form-check-label"
+                                    for="consentimento"
+                                >
+                                    Concordo que os dados introduzidos
+                                    sejam utilizados apenas para responder
+                                    ao meu pedido de contacto.
+                                </label>
+
+                            </div>
+
+
+                            <!-- Botão -->
+                            <button
+                                type="submit"
+                                class="btn btn-primary btn-lg w-100"
+                            >
+
+                                <i class="bi bi-send me-2"></i>
+
+                                Enviar mensagem
+
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Mensagem final -->
+    <section class="contact-bottom section-padding">
+
+        <div class="container text-center">
+
+            <div class="col-lg-8 mx-auto">
+
+                <i class="bi bi-lightbulb contact-lightbulb"></i>
+
+                <h2 class="section-title">
+                    Tens uma ideia?
+                </h2>
+
+                <p class="section-text">
+                    Não hesites em entrar em contacto.
+                    Uma boa conversa pode ser o primeiro passo
+                    para um grande projeto.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container text-center">
+
+            <p class="mb-0">
+                © 2026 Apio Gomes. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- JavaScript personalizado -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
